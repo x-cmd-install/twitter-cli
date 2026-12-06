@@ -36,7 +36,7 @@ Total: **12,152** lines of code across **55** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,045 · **Forks**: 304 · **Open issues**: 40 · **Contributors**: 31
+- **Stars**: 3,045 · **Forks**: 303 · **Open issues**: 40 · **Contributors**: 31
 
 ## Totals (cumulative)
 
@@ -46,12 +46,12 @@ Total: **12,152** lines of code across **55** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-06 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-06 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-08 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-10 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-15 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-06 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-07 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-09 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-11 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-16 | 1 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for twitter-cli lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:21:05Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:22:54Z._
